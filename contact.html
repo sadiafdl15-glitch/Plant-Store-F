@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blooming Oasis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./asset/css/style.css">
+</head>
+
+<body>
+
+
+
+    <header>
+
+        <!-- navvbar starts -->
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="./index.html">Blooming Oasis</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="./index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./contact.html">Contact</a>
+                        </li>
+
+
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- navvbar ends -->
+
+
+
+    </header>
+
+    <main>
+
+        <!-- Page Title -->
+        <section class="bg-light py-5">
+            <div class="container text-center">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- contact info -->
+
+        <section id="contact">
+            <div class="container py-5">
+                <div class="row">
+                    <div class="col-md-5">
+                        <h3>Contact Information</h3>
+
+                        <hr>
+
+                        <p>
+                            <strong>Email:</strong><br>
+                            info@bloomingoasis.com
+                        </p>
+                        <p>
+                            <strong>Phone:</strong><br>
+                            +880 1712-345678
+                        </p>
+
+                        <p>
+                            <strong>Address:</strong><br>
+                            123 Green Garden Road<br>
+                            Chattogram, Bangladesh
+                        </p>
+
+
+                    </div>
+
+
+                    <!-- contact form -->
+                    <div class="col-md-7">
+
+                        <h3>Send Us a Message</h3>
+                        <hr>
+
+                        <form id="contactForm" name="myForm" onsubmit="return validateForm()">
+                            <div class="mb-4">
+                                <label for="exampleInputEmail1" class="form-label">Email</label>
+                                <input type="email" name="email" class="form-control " id="exampleInputEmail1"
+                                    placeholder="name@example.com" aria-describedby="emailHelp">
+
+
+
+                            </div>
+                            <div class="mb-4">
+                                <label for="exampleInputPassword1" class="form-label">Message</label>
+
+                                <textarea class="form-control" name="message" placeholder="Write your message here..."
+                                    id="exampleFormControlTextarea1" rows="3"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-success submitBtn">Submit</button>
+                        </form>
+
+
+
+                    </div>
+
+
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Google map -->
+
+        <section class="container pb-5">
+            <h2 class="text-center mb-4">Our Location</h2>
+            <div class="ratio ratio-16x9">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d338903.46054256946!2d91.79239807343085!3d22.3269147721658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30acd8a64095dfd3%3A0x5015cc5bcb6905d9!2sChattogram!5e0!3m2!1sen!2sbd!4v1784898525037!5m2!1sen!2sbd"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin "></iframe>
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- Social Media -->
+        <section class="bg-success text-white py-5">
+            <div class="container  text-center  ">
+
+                <h2> Follow us</h2>
+
+                <p> Get plant care tips and updates. </p>
+
+
+                <a href=" " target="_blank" class=" btn btn-light m-2">Facebook</a>
+
+                <a href=" " target="_blank" class=" btn btn-light m-2">Instragram</a>
+
+                <a href=" " target="_blank" class=" btn btn-light m-2">YouTube</a>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+    </main>
+
+
+ <section class="livechat">
+
+
+        <div class="chat-icon" onclick="toggleChat()">
+            💬
+        </div>
+
+        <div class="chat-box" id="chatBox">
+
+            <div class="chat-header mb-2">
+                Plant Specialist
+                <span class="close-btn" onclick="closeChat()">&times;</span>
+            </div>
+
+            <div class="p-3">
+
+                <input type="text" id="message" class="form-control mb-4 focus-ring focus-ring-success" placeholder="Please enter your query...">
+
+                <button class="btn btn-success w-100" onclick="sendMessage()">
+
+                    Send
+
+                </button>
+
+                <p id="reply" class="mt-2"></p>
+
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+
+
+
+
+    <!-- Footer -->
+
+    <footer class="bg-dark py-4 text-center text-white">
+
+        <h5 id="datetime"> </h5>
+        <p>© 2026 Blooming Oasis</p>
+
+
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./asset/js/app.js"></script>
+
+
+
+
+</body>

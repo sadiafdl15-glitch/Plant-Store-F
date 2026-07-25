@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blooming Oasis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./asset/css/style.css">
+</head>
+
+<body>
+
+
+
+    <header>
+
+        <!-- navvbar starts -->
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="./index.html">Blooming Oasis</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " aria-current="page" href="./index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./contact.html">Contact</a>
+                        </li>
+
+
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- navvbar ends -->
+
+
+
+    </header>
+
+    <main>
+        <section class="container py-5 text-center bg-light">
+
+            <h2>Monstera Deliciosa</h2>
+            <p> One of the most popular indoor plants</p>
+
+        </section>
+
+        <!-- product -->
+
+        <section class="container py-5">
+
+            <div class="row">
+                <div class="col-md-6">
+
+                    <img src="./asset/images/product img 3.avif" class="img-fluid rounded shadow" alt="">
+
+                </div>
+                <div class="col-md-6">
+                    <h2>Monstera Plant</h2>
+                    <h4 class="text-success">$30</h4>
+                    <p> A beautiful tropical houseplant with large split leaves</p>
+                    <table class="table table-bordered">
+
+                        <tr>
+                            <th> Plant Size </th>
+                            <td> Small, Medium, Large</td>
+                        </tr>
+
+                        <tr>
+                            <th> Light </th>
+                            <td> Bright Indirect Light </td>
+                        </tr>
+
+
+                        <tr>
+                            <th> Watering </th>
+                            <td> Once every 7 days </td>
+                        </tr>
+
+
+                        <tr>
+                            <th> Toxicity </th>
+                            <td> Not Pet Friendly </td>
+                        </tr>
+
+
+                        <tr>
+                            <th> Repotting </th>
+                            <td> Every 1-2 Years</td>
+                        </tr>
+
+
+                    </table>
+
+                    <!-- Plant Pot -->
+
+                    <div class="mb-3">
+                        <label class="form-label"> Select Pot </label>
+                        <select class="form-select" id="pot">
+                            <option>None</option>
+                            <option> Plastic Pot </option>
+                            <option> Ceramic Pot </option>
+                            <option> Clay Pot </option>
+                        </select>
+                    </div>
+                    <!-- Plant Stand -->
+
+                    <div class="mb-3">
+                        <label class="form-label"> Plant Stand</label>
+                        <select class="form-select" id="stand">
+                            <option> None </option>
+                            <option> Wooden Stand </option>
+                            <option> Metal Stand </option>
+                            <option>Bamboo Stand</option>
+                        </select>
+                    </div>
+                    <!-- offcanvas -->
+
+
+                    <button class="btn btn-success" onclick="addCart()" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                        Add to Cart
+                    </button>
+
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample"
+                        aria-labelledby="offcanvasExampleLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title text-success fw-bold" id="offcanvasExampleLabel">Added to Cart
+                            </h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <div>
+                                <p><b>Plant:</b> Monstera Deliciosa</p>
+
+                                <p>
+                                    <b>Plant Pot:</b>
+                                    <span id="potResult"></span>
+                                </p>
+
+                                <p>
+                                    <b>Plant Stand:</b>
+                                    <span id="standResult"></span>
+                                </p>
+
+                               
+                                <hr>
+
+                                <h5 id="qty" class="mt-4">
+                                    Total Items in Cart :
+                                    <span class="badge bg-success" id="cartCount">0</span>
+                                </h5>
+
+
+                                <h5>Subtotal: <span id="subtotal">$0</span></h5>
+                            
+                            </div>
+
+                            
+
+
+
+
+
+                            <button class="btn btn-success mt-4" data-bs-dismiss="offcanvas">
+                                Continue Shopping
+                            </button>
+                        </div>
+                    </div>
+
+
+
+
+
+                </div>
+            </div>
+
+        </section>
+
+        <section class="container py-5">
+            <h2 class="text-center mb-4">Monstera Growth & Care</h2>
+            <div class="ratio ratio-16x9">
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/lcZW43hUlzc?si=9rI5EsX-oxS2kmBf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+            </div>
+        </section>
+
+
+
+        <!-- popular plants -->
+
+
+        <section class="container py-5">
+            <h2 class="text-center mb-4"> Plant Parent Tips </h2>
+            <div class="row ">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./asset/images/gal 3.jpg" class="img-fluid rounded">
+                        <div class="card-body">
+                            <h5>Sadia</h5>
+                            <p>"My Monters doubled in size after placing it near a bright window."</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./asset/images/gal 2.jpg" class="img-fluid rounded">
+                        <div class="card-body">
+                            <h5>Neha</h5>
+                            <p>"Water only when the top soil becomes dry."</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./asset/images/gal 4.avif" class="img-fluid rounded">
+                        <div class="card-body">
+                            <h5>Rahat</h5>
+                            <p>Cleaning the leaves keeps the plant healthy and shiny</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Related plants -->
+
+
+        <section class="container py-5">
+            <h2 class="text-center mb-4"> You May Also Like</h2>
+            <div class="row ">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./asset/images/plant small 2.avif" class="img-fluid rounded">
+                        <div class="card-body">
+                            <h5>Peace Lily</h5>
+                            <p>$15</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./asset/images/plant small 3.avif" class="img-fluid rounded">
+                        <div class="card-body">
+                            <h5>Snake Plant</h5>
+                            <p>$10</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="./asset/images/plant small 5.avif" class="img-fluid rounded">
+                        <div class="card-body">
+                            <h5>Pothos</h5>
+                            <p>$20</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+   <section class="livechat">
+
+
+        <div class="chat-icon" onclick="toggleChat()">
+            💬
+        </div>
+
+        <div class="chat-box" id="chatBox">
+
+            <div class="chat-header mb-2">
+                Plant Specialist
+                <span class="close-btn" onclick="closeChat()">&times;</span>
+            </div>
+
+            <div class="p-3">
+
+                <input type="text" id="message" class="form-control mb-4 focus-ring focus-ring-success" placeholder="Please enter your query...">
+
+                <button class="btn btn-success w-100" onclick="sendMessage()">
+
+                    Send
+
+                </button>
+
+                <p id="reply" class="mt-2"></p>
+
+            </div>
+
+        </div>
+
+
+
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="bg-dark py-4 text-center text-white">
+
+        <h5 id="datetime"> </h5>
+        <p>
+            Follow us
+            <a href=" " target="_blank" class="text-white">Facebook</a>
+            |
+            <a href=" " target="_blank" class="text-white">Instragram</a>
+            |
+            <a href=" " target="_blank" class="text-white">YouTube</a>
+        </p>
+
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./asset/js/app.js"></script>
+
+
+</body>
